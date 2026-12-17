@@ -14,12 +14,13 @@
   </script>
 
   <title>Privacy Policy — Samware Labs</title>
-  <meta name="description" content="Privacy Policy for applications and web services published by Samware Labs, an independent software studio based in Tamil Nadu, India." />
+  <meta name="description" content="Privacy Policy for Android, iOS, and web applications published by Samware Labs, an MSME-registered independent software studio in Tamil Nadu, India." />
   <meta name="author" content="Samware Labs" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#02060d" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://samwarelabs.pages.dev/privacy" />
+  <link rel="alternate" type="text/plain" title="Samware Labs AI Summary (llms.txt)" href="/llms.txt" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Samware Labs" />
@@ -27,17 +28,47 @@
   <meta property="og:url" content="https://samwarelabs.pages.dev/privacy" />
   <meta property="og:title" content="Privacy Policy — Samware Labs" />
   <meta property="og:description" content="Data collection, third-party services, retention, and deletion policies for Samware Labs apps and web services." />
-  <meta property="og:image" content="https://samwarelabs.pages.dev/og-image.png" />
+  <meta property="og:image" content="https://samwarelabs.pages.dev/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Samware Labs — Independent Software Studio" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Privacy Policy — Samware Labs" />
   <meta name="twitter:description" content="Data collection, third-party services, retention, and deletion policies for Samware Labs apps and web services." />
-  <meta name="twitter:image" content="https://samwarelabs.pages.dev/og-image.png" />
+  <meta name="twitter:image" content="https://samwarelabs.pages.dev/og-image.jpg" />
 
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" href="/favicon-96x96.png" sizes="96x96" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
   <link rel="manifest" href="/site.webmanifest" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://samwarelabs.pages.dev/privacy#webpage",
+          "url": "https://samwarelabs.pages.dev/privacy",
+          "name": "Privacy Policy — Samware Labs",
+          "description": "Data collection, third-party services, retention, and deletion policies for Samware Labs applications and web services.",
+          "inLanguage": "en-IN",
+          "dateModified": "2026-12-17",
+          "isPartOf": { "@id": "https://samwarelabs.pages.dev/#website" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://samwarelabs.pages.dev/" },
+            { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://samwarelabs.pages.dev/privacy" }
+          ]
+        }
+      ]
+    }
+  </script>
 
   <link rel="stylesheet" href="/src/styles/main.css" />
   <script type="module" src="/src/scripts/main.js"></script>
@@ -47,28 +78,11 @@
     <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
     <div class="container header-inner">
       <a href="/" class="brand-link">
-        <svg class="brand-mark" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="sl-top" x1="20" y1="20" x2="100" y2="55" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#0052CC" />
-              <stop offset="100%" stop-color="#00A3FF" />
-            </linearGradient>
-            <linearGradient id="sl-mid" x1="28" y1="35" x2="92" y2="85" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#003D99" />
-              <stop offset="50%" stop-color="#0066FF" />
-              <stop offset="100%" stop-color="#00A3FF" />
-            </linearGradient>
-            <linearGradient id="sl-bot" x1="22" y1="75" x2="95" y2="105" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#0066FF" />
-              <stop offset="100%" stop-color="#003B99" />
-            </linearGradient>
-          </defs>
-          <path d="M60 12L98 30L81 40L60 29L39 40L22 30L60 12Z" fill="url(#sl-top)" />
-          <path d="M22 30L39 40V46L98 76L81 86L22 54V30Z" fill="url(#sl-mid)" />
-          <path d="M98 76V90L81 80V66L98 76Z" fill="#00A3FF" />
-          <path d="M60 108L22 90L39 80L60 91L81 80L98 90L60 108Z" fill="url(#sl-bot)" />
-          <path d="M60 12L98 30L81 40L60 29V12Z" fill="#38BDF8" fill-opacity="0.35" />
-        </svg>
+        <picture class="brand-mark">
+          <source srcset="/brand-mark-64.avif" type="image/avif" />
+          <source srcset="/brand-mark-64.webp" type="image/webp" />
+          <img src="/brand-mark-64.png" alt="" width="32" height="32" decoding="async" />
+        </picture>
         <span class="brand-wordmark">
           Samware <span class="brand-gradient-text">Labs</span>
         </span>
@@ -93,6 +107,7 @@
             <li><a href="/#services">What We Build</a></li>
             <li><a href="/#about">About</a></li>
             <li><a href="/#apps">Apps</a></li>
+            <li><a href="/#faq">FAQ</a></li>
             <li><a href="/privacy" aria-current="page">Privacy</a></li>
             <li><a href="/#contact">Contact</a></li>
           </ul>
@@ -172,6 +187,7 @@
           <a href="/">Home</a>
           <a href="/#apps">Apps</a>
           <a href="/#contact">Contact</a>
+          <a href="/llms.txt">llms.txt</a>
         </nav>
       </div>
     </div>

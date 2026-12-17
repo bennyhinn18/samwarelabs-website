@@ -1,0 +1,10 @@
+/* TEAM */
+Studio: Samware Labs
+Founder & Engineer: Bennyhinn Sam T.
+Contact: bennyhinnsamedu@gmail.com
+Location: Colachel, Kanniyakumari, Tamil Nadu, India
+
+/* SITE */
+Last update: 2026/12/17
+Standards: HTML5, Modern CSS, ESNext, WCAG 2.2 AA, Schema.org JSON-LD, llms.txt
+Hosting: Cloudflare Pages

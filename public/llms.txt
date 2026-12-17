@@ -1,0 +1,22 @@
+# Samware Labs
+
+> Samware Labs is an independent, MSME-registered sole proprietorship software studio based in Tamil Nadu, India (NIC 62011), crafting reliable, privacy-first Android, iOS, and web applications.
+
+- Website: https://samwarelabs.pages.dev/
+- Privacy Policy: https://samwarelabs.pages.dev/privacy
+- Contact Email: bennyhinnsamedu@gmail.com
+- Founder: Bennyhinn Sam T.
+- Legal Entity: Samware Labs (Sole Proprietorship, India)
+- Udyam Registration Number: UDYAM-TN-09-0130090
+- NIC Classification: 62011 (Writing, modifying, testing of computer program to meet the needs of a particular client)
+- Registered Location: Colachel, Kanniyakumari, Tamil Nadu 629802, India
+
+## Core Focus
+- [Home](https://samwarelabs.pages.dev/): Studio overview, services, upcoming mobile and web releases, FAQ, privacy summary, and business verification details.
+- [Full Context (llms-full.txt)](https://samwarelabs.pages.dev/llms-full.txt): Complete structured specification for AI agents and search indexers.
+- [Privacy Policy](https://samwarelabs.pages.dev/privacy): Data collection, Google Play Services usage, retention, children's privacy, and 30-day data deletion SLA.
+
+## What We Build
+- **Mobile Applications**: Cross-platform Android and iOS apps built for offline resilience and everyday utility.
+- **Web Platforms**: Fast, accessible web applications and real-time collaborative tools running on modern edge infrastructure.
+- **Custom Software (NIC 62011)**: Tailored software engineering, modification, and testing built without unnecessary bloat.

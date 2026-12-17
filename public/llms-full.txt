@@ -1,0 +1,30 @@
+# Samware Labs — Full Studio Specification
+
+## Summary
+Samware Labs ("Simple, focused software built to last.") is an independent sole proprietorship software studio headquartered in Colachel, Kanniyakumari, Tamil Nadu, India. The studio builds privacy-respecting mobile applications (Android and iOS), edge-hosted web platforms, and custom software systems.
+
+## Business & Legal Verification
+- **Legal Name:** Samware Labs
+- **Entity Type:** Sole Proprietorship (India)
+- **Founder:** Bennyhinn Sam T.
+- **MSME Udyam Registration Number:** UDYAM-TN-09-0130090
+- **NIC Code:** 62011 (Computer programming activities)
+- **Registered Address:** 17/91c1, Promise Garden, North Kallukoottam Rd, Colachel, Kanniyakumari, Tamil Nadu – 629802, India
+- **Primary Contact & Privacy Email:** bennyhinnsamedu@gmail.com
+- **Canonical URL:** https://samwarelabs.pages.dev/
+
+## Services & Engineering Disciplines
+1. **Mobile Applications:** Cross-platform Android and iOS applications engineered for offline resilience, responsiveness, and everyday utility.
+2. **Web Platforms:** Fast, accessible web applications and real-time collaborative tools built on modern edge infrastructure.
+3. **Custom Software:** Writing, modifying, and testing tailored software systems designed for longevity and aligned with NIC 62011.
+
+## Upcoming Releases
+- **Utility App for Android** (Status: Coming Soon, Platform: Android) — Lightweight, distraction-free mobile utility built for fast daily workflows.
+- **Real-Time Web Workspace** (Status: In Development, Platform: Web) — Browser-based collaboration and workflow platform engineered for low-latency updates.
+- **Companion Mobile Suite** (Status: Coming Soon, Platform: Android & Web) — Cross-platform tools connecting mobile devices and web dashboards with offline-first sync.
+
+## Privacy Policy Summary (Effective December 17, 2026)
+- **Data Collection:** Samware Labs collects only data strictly necessary for core app functionality or standard anonymous diagnostics (crash logs, basic performance metrics). Samware Labs never sells, rents, or trades user data.
+- **Third-Party Services:** Apps may use standard platform services such as Google Play Services for app updates, licensing verification, or crash reporting.
+- **Retention & Deletion:** Local app data can be removed by clearing storage or uninstalling. Server-side data deletion requests emailed to bennyhinnsamedu@gmail.com are processed within 30 days.
+- **Full Policy URL:** https://samwarelabs.pages.dev/privacy

@@ -10,6 +10,12 @@
     <loc>https://samwarelabs.pages.dev/privacy</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://samwarelabs.pages.dev/llms.txt</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
