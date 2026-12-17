@@ -1,0 +1,19 @@
+{
+  "name": "samwarelabs-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Official website for Samware Labs — an independent software studio based in Tamil Nadu, India.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.6",
+    "@oddbird/popover-polyfill": "^0.7.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
