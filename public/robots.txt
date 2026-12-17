@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://samwarelabs-website.pages.dev/sitemap.xml
+Sitemap: https://samwarelabs.pages.dev/sitemap.xml
